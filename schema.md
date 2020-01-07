@@ -10,7 +10,7 @@ name | type | details
 `notebook_id` | *integer* | null false, foreign_key
 `title`| *string* | null false
 `body`| *text* | null true
-`tag` | *text* | null true
+`tag_ids` | *integer* | null true
 `trash`| *boolean*| null false
 
 * index on `notebook_id`, unique true
@@ -24,7 +24,7 @@ name | type | details
 `id` |  *integer* | null false, primary key
 `note_id` | *integer* | null false, foreign_key
 `title`| *string* | null false 
-
+`user_id`| *integer* | null false
 * index on `note_id`, unique true
 * index on `title`, unique true
 
@@ -34,7 +34,7 @@ name | type | details
 name | type  | details
 --- | --- | --
 `id` |  *integer* | null false, primary key
-`note_id`| *integer* | null false, unique: false, foreign_key
+`note_ids`| *integer* | null false, unique: false, foreign_key
 `title`| *string* | null false
 
 * index on  `note_id`
