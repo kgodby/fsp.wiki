@@ -74,5 +74,3 @@
         notebookItem: ['title must have atleast one character', 'title already taken']
     },
     session:{ currentUserId: 1}
-
-}````
