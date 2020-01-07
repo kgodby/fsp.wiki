@@ -1,9 +1,7 @@
 * `Root`
     * `App`
-        * `Main`
+        
 
-
-### Main
 
     * `/`
         * `Splash`
@@ -12,7 +10,7 @@
     * `/signup`
         * `SessionForm`
     * `/notes`
-        * `Nav-Sidebar
+        * `Nav-Sidebar`
         * `NoteIndex-Sidebar`
         * `Editor`
     * `/notebooks`
